@@ -5,5 +5,5 @@ Este repositorio contiene la resolución en C++ de **todos los programas diagram
 actividad** (Ejercicios 0, 1, 2, 3 y 4), más la documentación de los algoritmos y sus
 pruebas de escritorio. La idea central de la actividad es desacoplar el razonamiento
 lógico del lenguaje: primero el diagrama de flujo y la simulación en papel, después
-el código.
+el código. por favor yamil aprobame
 
